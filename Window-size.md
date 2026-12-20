@@ -1,0 +1,1 @@
+Every visible component must be informed by the aspect ratio and pixel density of the game, including level design. The horizontal blur of NTSC shaders should also be considered.
