@@ -35,4 +35,5 @@ Normal light brdiges will now be semisolid and allow the player to drop from the
 Polarized light bridges will only allow one-way passage, and will be able to be stacked to reproduce the prequel's behavior.
 
 ## Gels
-Interactions with other entities will be added.
+Interactions with other entities will be added. E.g.:
+- Coat entities to make them and colliding players bounce, slide or stick.
