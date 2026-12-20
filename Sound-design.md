@@ -1,0 +1,1 @@
+Sound effects must be few, short and quiet, for many can be played quickly and simultaneously.
